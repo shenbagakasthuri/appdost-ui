@@ -132,23 +132,36 @@ const Footer = () => {
       </div>
 
       {/* ---------- BOTTOM COPYRIGHT BAR ---------- */}
-      <div className="relative border-t border-white/10 pt-6 text-center text-gray-400 text-sm">
-        <p>
-          © 2025{" "}
-          <span className="text-[#00CCFF] font-semibold">AppDost</span> — Complete IT Solution. All rights reserved.
-        </p>
-        <div className="flex justify-center gap-3 mt-2 text-xs text-gray-400">
-          {["Privacy Policy", "Terms of Service", "Sitemap"].map((link) => (
-            <a
-              href="#"
-              key={link}
-              className="hover:text-[#00CCFF] transition-all duration-300"
-            >
-              {link}
-            </a>
-          ))}
-        </div>
-      </div>
+      
+<div className="relative border-t border-white/10 pt-6 text-center text-gray-400 text-sm">
+  <p>
+    © 2025{" "}
+    <span className="text-[#00CCFF] font-semibold">AppDost</span> — Complete IT Solution. All rights reserved.
+  </p>
+  <div className="flex justify-center gap-3 mt-2 text-xs text-gray-400">
+    <a
+      href="/privacy-policy"
+      className="hover:text-[#00CCFF] transition-all duration-300"
+    >
+      Privacy Policy
+    </a>
+    <span>•</span>
+    <a
+      href="/terms-of-service"
+      className="hover:text-[#00CCFF] transition-all duration-300"
+    >
+      Terms of Service
+    </a>
+    <span>•</span>
+    <a
+      href="/sitemap"
+      className="hover:text-[#00CCFF] transition-all duration-300"
+    >
+      Sitemap
+    </a>
+  </div>
+</div>
+
     </footer>
   );
 };
