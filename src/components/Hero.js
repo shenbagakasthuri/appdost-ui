@@ -27,7 +27,7 @@ const Hero = () => {
             index === currentImage ? "opacity-100" : "opacity-0"
           }`}
           style={{
-            backgroundImage: `linear-gradient(rgba(46, 88, 203, 0.65), rgba(137,102,182,0.65)), url(${img})`,
+            backgroundImage: `linear-gradient(rgba(46, 88, 203, 0.65), rgba(176, 132, 233, 0.65)), url(${img})`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
